@@ -1,0 +1,11 @@
+{
+  "name": "alpha-style",
+  "description": "Alpha-branded design skills for frontend development. Includes 21 skills (20 user-invocable) with a core alpha-style skill, Alpha-specific anti-patterns, and the full refinement command suite.",
+  "version": "0.1.0",
+  "author": {
+    "name": "PSkinnerTech"
+  },
+  "homepage": "https://github.com/PSkinnerTech/alpha-style",
+  "repository": "https://github.com/PSkinnerTech/alpha-style",
+  "skills": "./.claude/skills"
+}

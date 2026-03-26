@@ -1,0 +1,24 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "alpha-style",
+  "metadata": {
+    "description": "Alpha's design language for AI harnesses. One core skill, twenty commands, and Alpha-specific anti-patterns for premium frontend work."
+  },
+  "owner": {
+    "name": "PSkinnerTech"
+  },
+  "plugins": [
+    {
+      "name": "alpha-style",
+      "description": "Alpha-branded design skills for frontend development. Includes the core alpha-style skill plus the full command suite for audit, critique, normalize, polish, and more.",
+      "version": "0.1.0",
+      "author": {
+        "name": "PSkinnerTech"
+      },
+      "source": "./",
+      "category": "design",
+      "homepage": "https://github.com/PSkinnerTech/alpha-style",
+      "tags": ["design", "frontend", "ui", "ux", "skills", "commands"]
+    }
+  ]
+}
